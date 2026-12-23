@@ -36,3 +36,14 @@ g,h=-2,5
 i=g%h
 
 print(i)
+
+#Input in python
+
+name=(input("Name: "))
+print(name)
+
+Age=int(input("Age: "))
+print(Age)
+
+price=float(input("Enter price: "))
+print(price)
