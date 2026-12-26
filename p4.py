@@ -47,3 +47,15 @@ print(Age)
 
 price=float(input("Enter price: "))
 print(price)
+
+#Practice Time
+
+# /* is used to give in python for single line comment=>False
+#2NDName is an invalid identifier in python=>True.
+#** is a valid arithmetic operator in python=>True.
+#in is a logical operator in python=>False.
+#Variable declaration is implicit in python=>True.
+
+#Consider the given expression : Not True and False or True
+#Which of the following is not correct output of the given expression is evaluated.
+# ANS: True.

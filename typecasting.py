@@ -1,3 +1,5 @@
+#Type conversion & Typecasting.
+
 age=input("Enter your age: ")
 
 new_age=int(age)+1
@@ -5,3 +7,4 @@ print(new_age)
 
 print(float(new_age))
 bool(),str()
+
