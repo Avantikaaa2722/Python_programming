@@ -12,4 +12,4 @@ info={
     "age":35,
     "is_adult":True
 }
-print(info)
+print(type(info))
