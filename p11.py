@@ -14,3 +14,10 @@ b=3.4
 sum=a+b
 print(type(a))
 print(sum)
+
+#String typecasting
+
+x=3.14
+x=str(x)
+
+print(type(x))
